@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МАССИВ — студия мебели из массива дерева</title>
+  <meta name="description" content="Студия «МАССИВ»: обеденные столы, стулья, буфеты и кровати из дуба, ясеня, ореха и сосны. Шиповые соединения, масло с воском, изготовление под заказ.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='8' fill='%23241B12'/%3E%3Ccircle cx='17' cy='17' r='10.5' fill='none' stroke='%23C89B6A' stroke-width='1.6'/%3E%3Ccircle cx='17' cy='17' r='6.5' fill='none' stroke='%23C89B6A' stroke-width='1.6'/%3E%3Ccircle cx='17' cy='17' r='2.4' fill='%23B9762F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#catalog">Перейти к каталогу</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="МАССИВ — на главную">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#241B12"/><circle cx="17" cy="17" r="10.5" fill="none" stroke="#C89B6A" stroke-width="1.6"/><circle cx="17" cy="17" r="6.5" fill="none" stroke="#C89B6A" stroke-width="1.6"/><circle cx="17" cy="17" r="2.4" fill="#B9762F"/></svg>
+        <span class="logo-word">МАССИВ</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#workshop">Мастерская</a>
+        <a href="#materials">Материалы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button class="fav-toggle" id="fav-toggle" aria-label="Избранное">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.7 C12 20.7 4.3 13.9 4.3 9 C4.3 6.3 6.4 4.4 8.8 4.4 C10.2 4.4 11.4 5.1 12 6.1 C12.6 5.1 13.8 4.4 15.2 4.4 C17.6 4.4 19.7 6.3 19.7 9 C19.7 13.9 12 20.7 12 20.7 Z"/></svg>
+          <span class="fav-badge" id="fav-badge" hidden>0</span>
+        </button>
+        <button class="btn btn-primary" data-order-empty>Заказать</button>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#catalog">Каталог</a>
+    <a href="#workshop">Мастерская</a>
+    <a href="#materials">Материалы</a>
+    <a href="#contacts">Контакты</a>
+    <button class="btn btn-primary" data-order-empty>Заказать</button>
+  </div>
+
+  <main>
+    <!-- Герой -->
+    <section class="hero">
+      <svg class="hero-rings" viewBox="0 0 900 900" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="rgba(36,27,18,0.06)" stroke-width="1.5">
+          <circle cx="450" cy="450" r="440"/><circle cx="450" cy="450" r="392"/><circle cx="450" cy="450" r="344"/>
+          <circle cx="450" cy="450" r="296"/><circle cx="450" cy="450" r="248"/><circle cx="450" cy="450" r="200"/>
+          <circle cx="450" cy="450" r="152"/><circle cx="450" cy="450" r="104"/><circle cx="450" cy="450" r="56"/>
+        </g>
+      </svg>
+      <div class="container">
+        <p class="hero-label">Студия мебели из массива · Москва</p>
+        <h1>Мебель из цельного дерева</h1>
+        <p class="hero-sub">Дуб, ясень, орех и сосна. Соединения шиповые, покрытие — масло с воском: его можно обновить самим, без мастера.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">Смотреть каталог</a>
+          <a class="btn btn-ghost" href="#workshop">Как мы работаем</a>
+        </div>
+        <p class="hero-facts">
+          <span>Массив цельноламельный</span>
+          <span>Шиповые соединения</span>
+          <span>Покрытие масло-воск</span>
+        </p>
+        <div class="hero-stage">
+          <div class="hero-disc" aria-hidden="true"></div>
+          <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Каталог</p>
+          <h2>Каталог студии</h2>
+          <p>Десять предметов из массива. Фильтруйте по категории и породе; размер и исполнение меняются в карточке товара.</p>
+        </div>
+        <div class="catalog-tools">
+          <div class="chip-row" id="cat-chips" role="group" aria-label="Категории"></div>
+          <div class="chip-row" id="wood-chips" role="group" aria-label="Породы дерева"></div>
+          <div class="sort-wrap">
+            <span class="count-note" id="catalog-count"></span>
+            <label for="sort-select">Сортировка</label>
+            <select id="sort-select">
+              <option value="pop">По популярности</option>
+              <option value="price-asc">Сначала дешёвые</option>
+              <option value="price-desc">Сначала дорогие</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid" id="catalog-grid"></div>
+        <p class="catalog-empty" id="catalog-empty" hidden>
+          По этим фильтрам ничего нет.
+          <button class="btn btn-ghost btn-small" id="reset-filters">Сбросить фильтры</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- Мастерская -->
+    <section class="section dark" id="workshop">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Мастерская</p>
+          <h2>От бревна до вещи</h2>
+          <p>Четыре этапа, на которых мы не экономим. Всё делаем сами, в своём цехе в Москве.</p>
+        </div>
+        <div class="workshop-layout">
+          <ol class="steps reveal">
+            <li>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 L17 10 H14 L18 16 H6 L10 10 H7 Z"/><path d="M12 16 v5"/></svg></span>
+              <div>
+                <span class="step-num">01</span>
+                <h3>Отбор</h3>
+                <p>Берём заготовки у проверенных лесозаготовителей. Трещины и сучки на несущих зонах — в отход.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg></span>
+              <div>
+                <span class="step-num">02</span>
+                <h3>Сушка</h3>
+                <p>Камерная сушка до влажности 8%. Без неё дерево ведёт от перепадов влажности.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h7v8H4z"/><path d="M11 10.5h4.5l-2 1.5 2 1.5H11"/><path d="M18 8v8"/></svg></span>
+              <div>
+                <span class="step-num">03</span>
+                <h3>Сборка</h3>
+                <p>Шиповые и хвостовые соединения, столярный клей. Саморезы — только в съёмных узлах.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 C12 3.5 5.5 10.8 5.5 14.8 a6.5 6.5 0 0 0 13 0 C18.5 10.8 12 3.5 12 3.5 Z"/></svg></span>
+              <div>
+                <span class="step-num">04</span>
+                <h3>Покрытие</h3>
+                <p>Шлифовка от 120 до 400-й гритности и масло с воском в два слоя.</p>
+              </div>
+            </li>
+          </ol>
+          <figure class="rings-panel reveal">
+            <svg viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="#C89B6A">
+                <ellipse cx="160" cy="160" rx="150" ry="141" opacity=".30" transform="rotate(-8 160 160)"/>
+                <ellipse cx="160" cy="160" rx="122" ry="116" opacity=".40" transform="rotate(6 160 160)"/>
+                <ellipse cx="160" cy="160" rx="96" ry="90" opacity=".52" transform="rotate(-14 160 160)"/>
+                <ellipse cx="160" cy="160" rx="70" ry="66" opacity=".64" transform="rotate(10 160 160)"/>
+                <ellipse cx="160" cy="160" rx="46" ry="42" opacity=".78" transform="rotate(-4 160 160)"/>
+                <ellipse cx="160" cy="160" rx="24" ry="22" opacity=".9" transform="rotate(12 160 160)"/>
+              </g>
+              <circle cx="160" cy="160" r="6" fill="#B9762F"/>
+              <path d="M160 160 L198 42" stroke="rgba(244,239,228,0.35)" stroke-width="2.5" fill="none"/>
+            </svg>
+            <figcaption style="margin-top:18px;font-size:14px;color:rgba(244,239,228,.65);text-align:center;max-width:34ch">
+              Годовые кольца — паспорт дерева: по ним читают возраст и условия роста.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Породы -->
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Материалы</p>
+          <h2>Породы</h2>
+          <p>Четыре породы, с которыми работаем постоянно. Остальные — под заказ в мастерской.</p>
+        </div>
+        <div class="wood-rows" id="wood-rows"></div>
+      </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="quote-section">
+      <div class="container">
+        <figure class="quote-block reveal">
+          <blockquote>Дерево пахнет медом, а стыков не видно даже ладонью.</blockquote>
+          <figcaption>Анна — клиентка, стол «Гранит»</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Контакты</p>
+          <h2>Приезжайте в мастерскую</h2>
+          <p>Свой цех в Москве: покажем заготовки, образцы покрытия и изделия в сборе.</p>
+        </div>
+        <div class="contacts-grid">
+          <ul class="contact-list reveal">
+            <li><span class="k">Адрес</span><span class="v">Москва, ул. Мастерская, 12, стр. 3</span></li>
+            <li><span class="k">Телефон</span><span class="v"><a href="tel:+74951234567">+7 (495) 123-45-67</a></span></li>
+            <li><span class="k">Почта</span><span class="v"><a href="mailto:hello@massiv.studio">hello@massiv.studio</a></span></li>
+            <li><span class="k">Часы</span><span class="v">Пн–Пт, 10:00–19:00 · Сб–Вс — выходной</span></li>
+          </ul>
+          <div class="contacts-note reveal">
+            <p><strong>Нужен размер по вашим меркам?</strong><br>
+            Сделаем по эскизу или с ваших размеров — срок и цену согласуем до предоплаты.</p>
+            <button class="btn btn-primary" data-order-empty>Оставить заявку</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#F4EFE4" opacity=".08"/><circle cx="17" cy="17" r="10.5" fill="none" stroke="#C89B6A" stroke-width="1.6"/><circle cx="17" cy="17" r="6.5" fill="none" stroke="#C89B6A" stroke-width="1.6"/><circle cx="17" cy="17" r="2.4" fill="#B9762F"/></svg>
+          <span class="logo-word">МАССИВ</span>
+        </div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#catalog">Каталог</a>
+          <a href="#workshop">Мастерская</a>
+          <a href="#materials">Материалы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Студия МАССИВ · Москва</span>
+        <span>Демонстрационный сайт: названия, цены и контакты вымышлены.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Избранное -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-label="Избранное">
+    <div class="drawer-head">
+      <h2>Избранное</h2>
+      <button class="icon-btn" id="drawer-close" aria-label="Закрыть панель">×</button>
+    </div>
+    <ul class="drawer-list" id="drawer-list"></ul>
+    <div class="drawer-empty" id="drawer-empty" hidden>
+      Здесь пока пусто. Нажмите на сердечко на карточке товара — он сохранится в этом браузере.
+    </div>
+    <div class="drawer-foot" id="drawer-foot" hidden>
+      <div class="drawer-total"><span>Итого</span><span id="drawer-total"></span></div>
+      <button class="btn btn-primary" id="drawer-order">Оформить заказ</button>
+      <button class="btn btn-ghost" id="drawer-catalog">Продолжить выбор</button>
+    </div>
+  </aside>
+
+  <!-- Карточка товара -->
+  <div class="modal-backdrop" id="product-backdrop" hidden>
+    <div class="modal product-modal" role="dialog" aria-modal="true" aria-label="Карточка товара">
+      <button class="modal-close" id="product-close" aria-label="Закрыть карточку">×</button>
+      <div id="product-content"></div>
+    </div>
+  </div>
+
+  <!-- Заказ -->
+  <div class="modal-backdrop" id="order-backdrop" hidden>
+    <div class="modal order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+      <button class="modal-close" id="order-close" aria-label="Закрыть окно заказа">×</button>
+      <div class="order-body">
+        <div id="order-form-wrap">
+          <h2 id="order-title">Оформление заказа</h2>
+          <p class="order-lead">Свяжемся в рабочее время, уточним детали и согласуем доставку. Предоплата не нужна.</p>
+          <ul class="order-items" id="order-items"></ul>
+          <div class="order-total-row" id="order-total-row" hidden><span>Итого</span><span id="order-total"></span></div>
+          <form id="order-form" novalidate>
+            <div class="field">
+              <label for="order-name">Имя</label>
+              <input id="order-name" name="name" autocomplete="name" placeholder="Как к вам обращаться">
+              <p class="err"></p>
+            </div>
+            <div class="field">
+              <label for="order-phone">Телефон</label>
+              <input id="order-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00">
+              <p class="err"></p>
+            </div>
+            <div class="field">
+              <label for="order-comment">Комментарий</label>
+              <textarea id="order-comment" name="comment" placeholder="Например: нужен светлый оттенок масла"></textarea>
+            </div>
+            <div class="consent">
+              <label class="consent-row"><input type="checkbox" id="order-consent"><span>Согласен на обработку персональных данных</span></label>
+              <p class="err"></p>
+            </div>
+            <button class="btn btn-primary" type="submit" style="width:100%">Отправить заказ</button>
+          </form>
+        </div>
+        <div class="order-success" id="order-success" hidden>
+          <div class="ok-mark" aria-hidden="true">✓</div>
+          <h3>Заказ принят</h3>
+          <p>Номер <span class="num" id="order-num"></span>. Мы свяжемся с вами, уточним детали и согласуем доставку.</p>
+          <p class="demo-note">Демонстрационный сайт: заказ никуда не отправлен.</p>
+          <button class="btn btn-ghost" id="order-done">Хорошо</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/illustrations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

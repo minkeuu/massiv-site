@@ -1,0 +1,4 @@
+qa/
+tools/
+server.mjs
+node_modules/
